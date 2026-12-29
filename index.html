@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Sharma — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="top" style="background-color: #0C0C0C; overflow-x: clip;">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="fade-in" style="--fade-y: -20px;" data-delay="0">
+          <nav class="navbar" aria-label="Primary navigation">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="hero-title-wrap fade-in" style="--fade-y: 40px;" data-delay="150">
+          <h1 class="hero-title hero-heading">Hi, I’m Harsh</h1>
+        </div>
+
+        <div style="flex: 1;"></div>
+
+        <div class="hero-bottom">
+          <div class="fade-in" style="--fade-y: 20px;" data-delay="350">
+            <p class="hero-tagline">Software engineer building scalable web apps, AI agents &amp; automations</p>
+          </div>
+          <div class="fade-in" style="--fade-y: 20px;" data-delay="500">
+            <a href="#contact" class="contact-btn">Contact Me</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-portrait-wrap" id="magnetWrap">
+        <div class="fade-in" style="--fade-y: 30px;" data-delay="600">
+          <div class="hero-portrait-inner" id="magnetInner">
+            <img src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png" alt="Harsh Sharma portrait" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE SECTION ===== -->
+    <section class="marquee-section" id="marqueeSection" aria-label="Visual showcase">
+      <div class="marquee-rows">
+        <div class="marquee-row-viewport">
+          <div class="marquee-row" id="marqueeRow1"></div>
+        </div>
+        <div class="marquee-row-viewport">
+          <div class="marquee-row" id="marqueeRow2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section" id="about">
+      <div class="about-decor top-left fade-in" style="--fade-x: -80px; --fade-y: 0px;" data-delay="100">
+        <img src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png" alt="Moon icon" />
+      </div>
+      <div class="about-decor bottom-left fade-in" style="--fade-x: -80px; --fade-y: 0px;" data-delay="250">
+        <img src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png" alt="3D object" />
+      </div>
+      <div class="about-decor top-right fade-in" style="--fade-x: 80px; --fade-y: 0px;" data-delay="150">
+        <img src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png" alt="Lego icon" />
+      </div>
+      <div class="about-decor bottom-right fade-in" style="--fade-x: 80px; --fade-y: 0px;" data-delay="300">
+        <img src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png" alt="3D group" />
+      </div>
+
+      <div class="about-content">
+        <div class="about-inner">
+          <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+            <h2 class="about-heading hero-heading">About me</h2>
+          </div>
+          <p class="about-text" id="animatedText"></p>
+          <div class="about-meta-pill fade-in" style="--fade-y: 16px;" data-delay="200">
+            <span>Gurugram, Haryana</span>
+            <span class="about-meta-dot" aria-hidden="true">&bull;</span>
+            <span>B.Tech CSE (AI &amp; DS), 2021–2025</span>
+            <span class="about-meta-dot" aria-hidden="true">&bull;</span>
+            <span>LeetCode Knight (1900+)</span>
+          </div>
+        </div>
+        <div class="about-actions fade-in" style="--fade-y: 20px;" data-delay="300">
+          <a href="#contact" class="contact-btn">Contact Me</a>
+          <a href="https://github.com/sh-harsh-01" class="outline-btn-dark" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/harshsharma004" class="outline-btn-dark" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="experience-section" id="experience">
+      <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+        <h2 class="experience-heading">Experience</h2>
+      </div>
+      <div class="experience-list" id="experienceList"></div>
+
+      <div class="education-card fade-in" style="--fade-y: 24px;" data-delay="120">
+        <span class="education-eyebrow">Education</span>
+        <div class="education-row">
+          <div>
+            <div class="education-school">IIMT College of Engineering</div>
+            <div class="education-degree">B.Tech — Computer Science and Engineering (AI and DS)</div>
+          </div>
+          <div class="education-right">July 2021 – July 2025 &middot; Greater Noida, Uttar Pradesh</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects-section" id="projects">
+      <div class="projects-heading-wrap">
+        <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+          <h2 class="projects-heading hero-heading">Projects</h2>
+        </div>
+      </div>
+      <div class="project-cards-list" id="projectCards"></div>
+    </section>
+
+    <!-- ===== SKILLS & ACHIEVEMENTS SECTION ===== -->
+    <section class="skills-section" id="skills">
+      <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+        <h2 class="skills-heading">Skills</h2>
+      </div>
+      <div class="fade-in" style="--fade-y: 20px;" data-delay="120">
+        <p class="skills-subtitle">Full-stack engineering, cloud-ready APIs, and modern AI automation tooling across production systems.</p>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+
+      <div class="achievements-wrap">
+        <div class="fade-in" style="--fade-y: 30px;" data-delay="0">
+          <h3 class="achievements-heading">Achievements</h3>
+        </div>
+        <div class="achievements-grid" id="achievementsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-header">
+          <div class="fade-in" style="--fade-y: 40px;" data-delay="0">
+            <h2 class="contact-heading hero-heading">Contact</h2>
+          </div>
+          <div class="fade-in" style="--fade-y: 20px;" data-delay="120">
+            <p class="contact-subtitle">Looking to build scalable web applications, AI voice agents, or automated workflows? Let’s connect.</p>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-details fade-in" style="--fade-y: 30px;" data-delay="100">
+            <div class="contact-detail-group">
+              <span class="contact-label">Email</span>
+              <a class="contact-email" href="mailto:harshsharma.iv@gmail.com">harshsharma.iv@gmail.com</a>
+            </div>
+            <div class="contact-detail-group">
+              <span class="contact-label">Phone</span>
+              <a class="contact-email" href="tel:+917895231178">+91-7895231178</a>
+            </div>
+            <div class="contact-detail-group">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Gurugram, Haryana</span>
+            </div>
+            <div class="contact-detail-group">
+              <span class="contact-label">Current Role</span>
+              <span class="contact-value">Software Engineer at Oyik AI (Remote)</span>
+            </div>
+            <div class="contact-detail-group">
+              <span class="contact-label">Profiles</span>
+              <div class="contact-socials">
+                <a class="social-pill" href="https://linkedin.com/in/harshsharma004" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="social-pill" href="https://github.com/sh-harsh-01" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form fade-in" id="contactForm" style="--fade-y: 30px;" data-delay="200" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contactTopic">Topic</label>
+              <select id="contactTopic" name="topic">
+                <option value="Software Engineering Opportunity" selected>Software Engineering Opportunity</option>
+                <option value="AI Chatbots / Voice Agents / n8n">AI Chatbots / Voice Agents / n8n</option>
+                <option value="Full-Stack Web Project">Full-Stack Web Project</option>
+                <option value="Collaboration / Mentoring">Collaboration / Mentoring</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" placeholder="Tell me about the role, project, or idea..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="contact-btn">Send Message</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span>&copy; 2026 Harsh Sharma — Software Engineer</span>
+        <a href="#top">Back to top &uarr;</a>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
